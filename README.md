@@ -5,7 +5,7 @@ Undergraduate Physics & CS student at the University of Southern Mississippi foc
 
 ### Selected Coursework & Research (Private Code)
 **Computational Physics & Simulation Study (C, C++, Python)**
-*Note: Source code and visual outputs are kept private per university coursework and ongoing research guidelines.*
+*Note: Source code and visual outputs are kept private per university coursework guidelines.*
 
 What I built and learned from scratch:
 * **3D Particle Simulations:** Coded simulations in C to model how particles move, interact, and stay stable at different temperatures.
