@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi, I'm Aadarsha Bhattarai 👋
+Undergraduate Physics & CS student at the University of Southern Mississippi focused on **Computational Physics**, **Scientific Machine Learning (PINNs)**, and **Numerical Modeling**.
 
-<!--
-**aadar-bh/aadar-bh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Selected Coursework & Research (Private Code)
+**Computational Physics & Simulation Study (C)**
+*Note: Source code and visual outputs are kept private per university coursework and ongoing research guidelines.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I built and learned from scratch:
+* **3D Particle Simulations:** Coded simulations in C to model how particles move, interact, and stay stable at different temperatures.
+* **Accuracy & Reliability Testing:** Compared different calculation methods to ensure the simulations stayed physically accurate over time.
+* **Smart Search & Optimization:** Used probability-based modeling (Monte Carlo) and automated optimization techniques (Simulated Annealing) to find the most stable, lowest-energy arrangements of particles.
+* **Core Skills:** Low-level C programming, problem-solving from first principles, and testing computational models.
+
+---
+
+### Connect
+[LinkedIn](https://linkedin.com/in/aadarsha-bhattarai1) • `aadarsha.bhattarai@usm.edu`
+
