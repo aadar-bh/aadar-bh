@@ -7,7 +7,7 @@ Undergraduate Physics & CS student at the University of Southern Mississippi foc
 **Computational Physics & Simulation Study (C, C++, Python)**
 *Note: Source code and visual outputs are kept private per university coursework guidelines.*
 
-What I built and learned from scratch:
+What I learned and built from scratch:
 * **3D Particle Simulations:** Coded simulations in C to model how particles move, interact, and stay stable at different temperatures.
 * **Accuracy & Reliability Testing:** Compared different calculation methods to ensure the simulations stayed physically accurate over time.
 * **Smart Search & Optimization:** Used probability-based modeling (**Monte Carlo**) and automated optimization techniques (**Simulated Annealing**) to find the most stable, lowest-energy arrangements of particles.
