@@ -15,7 +15,7 @@ What I learned and built from scratch:
 
 ---
 
-I'm immensely interested in pursuing Physics-inspired Math, problem-solving, and thinking style for theroetical computer science and AI, advancing the frontiers of modern scientific computing and discovering physics in the way. 
+I'm highly interested and building deep intuitions in Physics-inspired Mathematics, problem-solving, and first-principles reasoning for theoretical computer science and AI—advancing scientific computing and uncovering new physics along the way.
 
 ### Connect
 [LinkedIn](https://linkedin.com/in/aadarsha-bhattarai1) • `aadarsha.bhattarai@usm.edu` • `aadarshabhattarai1@gmail.com`
