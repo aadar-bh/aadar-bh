@@ -1,5 +1,5 @@
 ### Hi, I'm Aadarsha Bhattarai 👋
-Undergraduate Physics & CS student at the University of Southern Mississippi focused on **Computational Physics**, **Scientific Computing**, and **PINNs for Partial Differntial Equations (PDEs)**.
+Undergraduate Physics & CS student at the University of Southern Mississippi focused on **Computational Physics**, **Scientific Computing**, and **PINNs for physical systems and Partial Differntial Equations (PDEs)**.
 
 ---
 
