@@ -15,7 +15,7 @@ What I learned and built from scratch:
 
 ---
 
-I'm highly interested and building deep intuitions in Physics-inspired Mathematics, problem-solving, and first-principles reasoning for theoretical computer science and AI—advancing scientific computing and uncovering new physics along the way.
+I'm highly interested and building deep intuitions in Physics-inspired Mathematics, problem-solving, and first-principles reasoning for theoretical Computer Science and AI—advancing scientific computing and uncovering new physics along the way.
 
 ### Connect
 [LinkedIn](https://linkedin.com/in/aadarsha-bhattarai1) • `aadarsha.bhattarai@usm.edu` • `aadarshabhattarai1@gmail.com`
