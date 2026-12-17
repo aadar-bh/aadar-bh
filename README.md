@@ -1,20 +1,20 @@
 ### Hi, I'm Aadarsha Bhattarai 👋
-Undergraduate Physics & CS student at the University of Southern Mississippi focused on **Computational Physics**, **Scientific Machine Learning (PINNs)**, and **Numerical Modeling**.
+Undergraduate Physics & CS student at the University of Southern Mississippi focused on **Computational Physics**, **Scientific Computing**, and **PINNs for Partial Differntial Equations (PDEs)**.
 
 ---
 
 ### Selected Coursework & Research (Private Code)
-**Computational Physics & Simulation Study (C)**
+**Computational Physics & Simulation Study (C, C++, Python)**
 *Note: Source code and visual outputs are kept private per university coursework and ongoing research guidelines.*
 
 What I built and learned from scratch:
 * **3D Particle Simulations:** Coded simulations in C to model how particles move, interact, and stay stable at different temperatures.
 * **Accuracy & Reliability Testing:** Compared different calculation methods to ensure the simulations stayed physically accurate over time.
-* **Smart Search & Optimization:** Used probability-based modeling (Monte Carlo) and automated optimization techniques (Simulated Annealing) to find the most stable, lowest-energy arrangements of particles.
+* **Smart Search & Optimization:** Used probability-based modeling (**Monte Carlo**) and automated optimization techniques (**Simulated Annealing**) to find the most stable, lowest-energy arrangements of particles.
 * **Core Skills:** Low-level C programming, problem-solving from first principles, and testing computational models.
 
 ---
 
 ### Connect
-[LinkedIn](https://linkedin.com/in/aadarsha-bhattarai1) • `aadarsha.bhattarai@usm.edu`
+[LinkedIn](https://linkedin.com/in/aadarsha-bhattarai1) • `aadarsha.bhattarai@usm.edu` • 'aadarshabhattarai1@gmail.com'
 
