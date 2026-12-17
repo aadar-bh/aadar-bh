@@ -16,5 +16,5 @@ What I built and learned from scratch:
 ---
 
 ### Connect
-[LinkedIn](https://linkedin.com/in/aadarsha-bhattarai1) • `aadarsha.bhattarai@usm.edu` • 'aadarshabhattarai1@gmail.com'
+[LinkedIn](https://linkedin.com/in/aadarsha-bhattarai1) • `aadarsha.bhattarai@usm.edu` • `aadarshabhattarai1@gmail.com`
 
